@@ -16,4 +16,4 @@ Explanation of how the graph works (according to characters):
 
 ` ` - empty space.
 
-Some of the characters may not be visible on the graph due to either points/fill overlapping them or due to points and/or fill not being calculated.
+Some of the characters may not be always visible on the graph due to either points/fill overlapping them or due to points and/or fill not being calculated.
